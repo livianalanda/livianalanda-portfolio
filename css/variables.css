@@ -1,0 +1,64 @@
+:root {
+  /* Backgrounds — never pure black */
+  --bg-0: #04091A;
+  --bg-1: #061127;
+  --bg-2: #08152C;
+  --bg-3: #091B35;
+
+  /* Blues */
+  --blue-electric: #3EA6FF;
+  --blue-secondary: #1C78FF;
+  --blue-light: #7DD3FF;
+
+  /* Purples — small accents only */
+  --purple: #A96CFF;
+  --lilac: #C7A8FF;
+
+  /* Text */
+  --white-blue: #EDF6FF;
+  --text-subtitle: #9FB4D8;
+  --text-body: #C7D3E8;
+  --text-muted: #6B7FA3;
+
+  /* Glass */
+  --glass-bg: rgba(10, 25, 60, 0.18);
+  --glass-border: rgba(120, 180, 255, 0.35);
+  --glass-border-hover: rgba(126, 211, 255, 0.6);
+  --glass-blur: 40px;
+
+  /* Shadows / glow */
+  --shadow-glow: 0 0 40px rgba(80, 170, 255, 0.18);
+  --shadow-glow-strong: 0 0 60px rgba(80, 170, 255, 0.3);
+  --shadow-purple-glow: 0 0 40px rgba(169, 108, 255, 0.18);
+
+  /* Radii */
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Manrope', 'Inter', sans-serif;
+  --font-body: 'Inter', 'Manrope', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --fw-title: 700;
+  --fw-subtitle: 500;
+  --fw-body: 300;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 280ms var(--ease-out);
+  --transition-med: 400ms var(--ease-out);
+  --transition-float: 6s ease-in-out infinite;
+
+  /* Layout */
+  --container-w: 1280px;
+  --gutter: clamp(1.5rem, 5vw, 6rem);
+  --section-pad: clamp(5rem, 10vw, 9rem);
+
+  /* z-index scale */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-nav: 100;
+  --z-cursor: 200;
+}

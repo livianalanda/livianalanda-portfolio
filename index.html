@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lívia Nalanda — Data Analytics Portfolio</title>
+<meta name="description" content="Portfólio de Lívia Nalanda — análise de dados, dashboards e decisões orientadas por dados, com Lyra, assistente de IA." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<script>document.documentElement.classList.add('js-ready');</script>
+
+<!-- Ambient background -->
+<div class="ambient-bg" aria-hidden="true">
+  <div class="grid-lines"></div>
+  <canvas id="particle-canvas"></canvas>
+  <div class="glow-orb glow-orb--1"></div>
+  <div class="glow-orb glow-orb--2"></div>
+</div>
+<div id="cursor-glow" aria-hidden="true"></div>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="container navbar__inner">
+    <a href="#hero" class="brand">
+      <span class="brand__mark"><img src="assets/images/protagonista.jpeg" alt="" /></span>
+      Lívia Nalanda
+    </a>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#certificacoes">Certificações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <div class="hero__eyebrow-row">
+          <span class="eyebrow">Lyra · AI Assistant</span>
+        </div>
+        <h1 class="hero__title">Lívia <span class="text-gradient">Nalanda</span></h1>
+        <p class="hero__subtitle">Data Analytics Portfolio</p>
+        <p class="hero__desc">Transformando dados em insights estratégicos e decisões inteligentes — do planejamento tático à visualização de indicadores.</p>
+        <div class="hero__ctas">
+          <a href="#projetos" class="btn btn--primary">Ver projetos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a href="#contato" class="btn">Falar comigo</a>
+        </div>
+        <div class="hero__stack">
+          <span class="pill">SQL</span>
+          <span class="pill">Python</span>
+          <span class="pill">Power BI</span>
+          <span class="pill">Excel</span>
+        </div>
+      </div>
+
+      <div class="hero__stage">
+        <div class="hero__platform" aria-hidden="true">
+          <svg viewBox="0 0 300 300">
+            <defs>
+              <radialGradient id="platformGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#3EA6FF" stop-opacity="0.55"/>
+                <stop offset="100%" stop-color="#3EA6FF" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="150" cy="150" rx="130" ry="130" fill="url(#platformGlow)"/>
+            <g class="platform-ring" stroke="#7DD3FF" stroke-opacity="0.55" fill="none">
+              <ellipse cx="150" cy="150" rx="110" ry="110" stroke-width="1" stroke-dasharray="2 8"/>
+            </g>
+            <g class="platform-ring platform-ring--rev" stroke="#3EA6FF" stroke-opacity="0.4" fill="none">
+              <ellipse cx="150" cy="150" rx="85" ry="85" stroke-width="1"/>
+            </g>
+            <ellipse cx="150" cy="150" rx="55" ry="55" fill="none" stroke="#EDF6FF" stroke-opacity="0.35" stroke-width="1"/>
+          </svg>
+        </div>
+
+        <img class="hero__lyra" src="assets/images/lyra-hero.png" alt="Lyra, mascote e assistente de IA, flutuando sobre uma plataforma holográfica" />
+
+        <div class="float-card float-card--sql glass">
+          <div class="float-card__head"><span>SQL Query</span><span class="dot"></span></div>
+          <code><span class="kw">SELECT</span> month,
+  <span class="kw">COUNT</span>(*) <span class="kw">AS</span> <span class="id">total_orders</span>
+<span class="kw">FROM</span> orders
+<span class="kw">GROUP BY</span> <span class="val">1</span>;</code>
+        </div>
+
+        <div class="float-card float-card--python glass">
+          <div class="float-card__head"><span>Python</span><span class="dot"></span></div>
+          <code><span class="kw">import</span> pandas <span class="kw">as</span> pd
+df = pd.read_csv(<span class="val">'data.csv'</span>)
+df.groupby(<span class="val">'month'</span>)</code>
+        </div>
+
+        <div class="float-card float-card--kpi glass">
+          <div class="float-card__head"><span>KPIs</span><span class="dot"></span></div>
+          <div class="kpi-num">8.742.512</div>
+          <div class="kpi-delta">+21,3% vs. mês anterior</div>
+        </div>
+
+        <div class="float-card float-card--chart glass">
+          <div class="float-card__head"><span>Revenue Trend</span><span class="dot"></span></div>
+          <svg viewBox="0 0 140 46" width="140" height="46">
+            <polyline points="0,36 20,30 40,32 60,20 80,24 100,10 120,14 140,4" fill="none" stroke="#3EA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-cue"><span class="line"></span>scroll</div>
+  </section>
+
+  <!-- ================= SOBRE ================= -->
+  <section class="section" id="sobre">
+    <div class="container about__grid">
+      <div class="about__portrait glass reveal">
+        <img src="assets/images/protagonista.jpeg" alt="Lívia Nalanda, diretora de planejamento tático e cofundadora da Auryx" />
+      </div>
+      <div class="about__text reveal">
+        <span class="eyebrow">Sobre mim</span>
+        <h2>Planejamento estratégico com base em dados</h2>
+        <p>Sou Diretora de Planejamento Tático e cofundadora da Auryx, onde traduzo dados complexos em decisões claras. Meu trabalho conecta análise, tecnologia e visão de negócio para transformar números em direção estratégica.</p>
+        <p>Atuo do desenho de pipelines de dados à construção de dashboards executivos — sempre buscando a interseção entre rigor analítico e clareza de comunicação. A Lyra, minha assistente de IA, acompanha esse processo e representa essa forma de trabalhar: precisa, elegante e orientada a resultado.</p>
+        <div class="about__stats">
+          <div class="about__stat"><b data-counter="3" data-suffix="+">0</b><span>anos de experiência</span></div>
+          <div class="about__stat"><b data-counter="20" data-suffix="+">0</b><span>projetos entregues</span></div>
+          <div class="about__stat"><b data-counter="4">0</b><span>ferramentas principais</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HABILIDADES ================= -->
+  <section class="section" id="habilidades">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Stack</span>
+        <h2>Habilidades &amp; ferramentas</h2>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skill-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+          </div>
+          <h3>SQL</h3>
+          <p>Modelagem de dados, consultas complexas e otimização de performance.</p>
+          <div class="skill-card__bar"><i style="width:92%"></i></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 3v4H9V5l3-3z"/><path d="M12 22l-3-3v-4h6v4l-3 3z"/><circle cx="9.5" cy="7.5" r="1"/><circle cx="14.5" cy="16.5" r="1"/></svg>
+          </div>
+          <h3>Python</h3>
+          <p>Automação, análise exploratória e scripts de tratamento de dados.</p>
+          <div class="skill-card__bar"><i style="width:85%"></i></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg>
+          </div>
+          <h3>Power BI</h3>
+          <p>Dashboards executivos, DAX e storytelling com dados.</p>
+          <div class="skill-card__bar"><i style="width:88%"></i></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>
+          </div>
+          <h3>Excel</h3>
+          <p>Modelos financeiros, tabelas dinâmicas e automações avançadas.</p>
+          <div class="skill-card__bar"><i style="width:95%"></i></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 3l0 6l6 0"/></svg>
+          </div>
+          <h3>Planejamento Tático</h3>
+          <p>Estruturação de metas, indicadores e processos de decisão.</p>
+          <div class="skill-card__bar"><i style="width:90%"></i></div>
+        </div>
+
+        <div class="skill-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M6 19V9M12 19V5M18 19v12"/></svg>
+          </div>
+          <h3>Data Storytelling</h3>
+          <p>Comunicação de resultados com clareza para stakeholders.</p>
+          <div class="skill-card__bar"><i style="width:87%"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJETOS ================= -->
+  <section class="section" id="projetos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Trabalhos</span>
+        <h2>Projetos selecionados</h2>
+      </div>
+      <div class="projects__grid">
+
+        <article class="project-card glass reveal">
+          <div class="project-card__thumb">
+            <svg viewBox="0 0 200 100" width="70%"><polyline points="0,80 30,60 60,68 90,35 120,45 150,15 180,25" fill="none" stroke="#3EA6FF" stroke-width="2"/></svg>
+          </div>
+          <h3>Auryx</h3>
+          <p>Cofundação e Direção de Planejamento Tático em uma empresa focada em transformar estratégia em execução orientada por dados.</p>
+          <div class="project-card__tags">
+            <span class="tag">Estratégia</span>
+            <span class="tag">Planejamento</span>
+            <span class="tag">Dashboards</span>
+          </div>
+          <a href="#contato" class="project-card__link">Saiba mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-card__thumb">
+            <svg viewBox="0 0 100 100" width="45%"><circle cx="50" cy="50" r="40" fill="none" stroke="#3EA6FF" stroke-width="8" stroke-dasharray="180 250"/></svg>
+          </div>
+          <h3>Dashboard de Performance</h3>
+          <p>Painel executivo para acompanhamento de indicadores comerciais em tempo real, construído em Power BI.</p>
+          <div class="project-card__tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">KPIs</span>
+          </div>
+          <a href="#contato" class="project-card__link">Saiba mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-card__thumb">
+            <svg viewBox="0 0 24 24" width="30%" fill="none" stroke="#3EA6FF" stroke-width="1.4"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/></svg>
+          </div>
+          <h3>Pipeline de Dados</h3>
+          <p>Automação de ETL em Python e SQL para consolidação de bases comerciais e financeiras.</p>
+          <div class="project-card__tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Automação</span>
+          </div>
+          <a href="#contato" class="project-card__link">Saiba mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIÊNCIA ================= -->
+  <section class="section" id="experiencia">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Trajetória</span>
+        <h2>Experiência</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-item__meta">Atual</div>
+          <h3>Diretora de Planejamento Tático</h3>
+          <h4>Auryx — Cofundadora</h4>
+          <p>Liderança do planejamento tático da empresa, ao lado de Tiago (Planejamento Operacional) e Edin Faria (Planejamento Estratégico), transformando dados em decisões de negócio.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-item__meta">2022 — 2024</div>
+          <h3>Analista de Business Intelligence Sênior</h3>
+          <h4>Nortec Soluções em Dados</h4>
+          <p>Liderei a estruturação da área de BI, criando dashboards executivos em Power BI e pipelines de ETL em Python. Reduzi em 40% o tempo de geração de relatórios gerenciais e implementei a cultura de decisão orientada por dados entre as áreas comercial e financeira.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-item__meta">2019 — 2022</div>
+          <h3>Analista de Dados Pleno</h3>
+          <h4>Vórtice Consultoria</h4>
+          <p>Responsável por modelagem de dados, automação de relatórios em SQL e Excel avançado, e suporte analítico direto à diretoria em processos de planejamento orçamentário e forecast.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-item__meta">Formação</div>
+          <h3>MBA em Data Science &amp; Analytics</h3>
+          <h4>FGV — Fundação Getulio Vargas</h4>
+          <p>Especialização em estatística aplicada, modelagem preditiva e ferramentas de business intelligence para tomada de decisão estratégica.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-item__meta">Formação</div>
+          <h3>Bacharelado em Administração</h3>
+          <h4>Universidade Federal de Goiás (UFG)</h4>
+          <p>Base em gestão, finanças e planejamento estratégico, com ênfase em projetos de conclusão voltados a análise de dados aplicada a negócios.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CERTIFICAÇÕES ================= -->
+  <section class="section" id="certificacoes">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Credenciais</span>
+        <h2>Certificações</h2>
+      </div>
+      <div class="certs__grid">
+
+        <div class="cert-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>
+          </div>
+          <div class="cert-card__text">
+            <h3>Data Analytics Professional Certificate</h3>
+            <span>Google · 2023</span>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>
+          </div>
+          <div class="cert-card__text">
+            <h3>Microsoft Power BI Data Analyst Associate (PL-300)</h3>
+            <span>Microsoft · 2023</span>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>
+          </div>
+          <div class="cert-card__text">
+            <h3>Planejamento Estratégico e Gestão por Indicadores</h3>
+            <span>FGV Management · 2022</span>
+          </div>
+        </div>
+
+        <div class="cert-card glass reveal">
+          <div class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>
+          </div>
+          <div class="cert-card__text">
+            <h3>Python for Data Science</h3>
+            <span>DataCamp · 2021</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATO ================= -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="contact__panel glass reveal">
+        <div class="contact__info">
+          <span class="eyebrow">Vamos conversar</span>
+          <h2>Pronta para o próximo projeto</h2>
+          <p>Disponível para novas colaborações, projetos de dados e oportunidades estratégicas. Envie uma mensagem ou me encontre nos canais abaixo.</p>
+          <div class="contact__links">
+            <a href="mailto:contato@livianalanda.com">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              contato@livianalanda.com
+            </a>
+            <a href="https://linkedin.com/in/livianalanda" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9v12M10 13a4 4 0 0 1 8 0v8"/></svg>
+              linkedin.com/in/livianalanda
+            </a>
+            <a href="https://auryx.com" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg>
+              auryx.com
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" onsubmit="event.preventDefault();">
+          <div class="form-field">
+            <label for="name">Nome</label>
+            <input id="name" type="text" placeholder="Seu nome" required />
+          </div>
+          <div class="form-field">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-field">
+            <label for="message">Mensagem</label>
+            <textarea id="message" placeholder="Conte-me sobre o seu projeto..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Enviar mensagem
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__sig">
+      <img src="assets/images/lyra-hero.png" alt="" />
+      <span>Lívia Nalanda · Data Analytics Portfolio · © 2026</span>
+    </div>
+    <div class="footer__socials">
+      <a href="mailto:contato@livianalanda.com" aria-label="E-mail">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>
+      <a href="https://linkedin.com/in/livianalanda" aria-label="LinkedIn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9v12M10 13a4 4 0 0 1 8 0v8"/></svg>
+      </a>
+      <a href="https://github.com/livianalanda" aria-label="GitHub" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.68-4.58 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/navbar.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/counters.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

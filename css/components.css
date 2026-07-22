@@ -1,0 +1,258 @@
+/* ---------- Glass panel base ---------- */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-glow), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  position: relative;
+  transition: transform var(--transition-med), border-color var(--transition-med), box-shadow var(--transition-med);
+}
+
+.glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 40%);
+  pointer-events: none;
+}
+
+.glass:hover {
+  transform: scale(1.02);
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--shadow-glow-strong), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-nav);
+  padding: 1.1rem 0;
+  transition: background var(--transition-med), border-color var(--transition-med), padding var(--transition-med);
+  border-bottom: 1px solid transparent;
+}
+
+.navbar.is-scrolled {
+  background: rgba(6, 12, 30, 0.55);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(120, 180, 255, 0.16);
+  padding: 0.75rem 0;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-display);
+  font-weight: var(--fw-title);
+  font-size: 1.05rem;
+  color: var(--white-blue);
+  letter-spacing: 0.01em;
+}
+
+.brand__mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-glow);
+  flex-shrink: 0;
+}
+
+.brand__mark img { width: 100%; height: 100%; object-fit: cover; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 2vw, 2.25rem);
+}
+
+.nav-links a {
+  font-size: 0.9rem;
+  font-weight: var(--fw-subtitle);
+  color: var(--text-subtitle);
+  position: relative;
+  padding: 0.3rem 0;
+  transition: color var(--transition-fast);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0; bottom: -2px;
+  height: 1px;
+  background: var(--blue-electric);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition-fast);
+  box-shadow: 0 0 8px var(--blue-electric);
+}
+
+.nav-links a:hover,
+.nav-links a.is-active {
+  color: var(--white-blue);
+}
+
+.nav-links a:hover::after,
+.nav-links a.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-toggle {
+  display: none;
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  align-items: center;
+  justify-content: center;
+  color: var(--white-blue);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: var(--fw-subtitle);
+  font-size: 0.92rem;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  color: var(--white-blue);
+  box-shadow: var(--shadow-glow);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.btn:hover {
+  transform: translateY(-2px) scale(1.015);
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--shadow-glow-strong);
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, rgba(62, 166, 255, 0.25), rgba(28, 120, 255, 0.15));
+  border-color: rgba(126, 211, 255, 0.5);
+}
+
+.btn svg { width: 18px; height: 18px; }
+
+/* ---------- Badges / pills ---------- */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  color: var(--blue-light);
+  background: rgba(62, 166, 255, 0.08);
+  border: 1px solid rgba(120, 180, 255, 0.25);
+}
+
+/* ---------- Floating dashboard card (hero) ---------- */
+.float-card {
+  position: absolute;
+  padding: 1.1rem 1.3rem;
+  min-width: 190px;
+  animation: floatY var(--transition-float);
+  z-index: 3;
+}
+
+.float-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin-bottom: 0.6rem;
+  opacity: 0.85;
+}
+
+.float-card__head span.dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--blue-electric);
+  box-shadow: 0 0 6px var(--blue-electric);
+}
+
+.float-card code {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.6;
+  white-space: pre;
+  color: var(--text-body);
+}
+
+.float-card code .kw { color: var(--blue-light); }
+.float-card code .id { color: var(--white-blue); }
+.float-card code .val { color: var(--purple); }
+
+.float-card .kpi-num {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--white-blue);
+}
+
+.float-card .kpi-delta {
+  font-size: 0.72rem;
+  color: #7EE7A8;
+}
+
+/* ---------- Icon tile (skills) ---------- */
+.icon-tile {
+  width: 44px; height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--glass-border);
+  background: rgba(62, 166, 255, 0.06);
+  color: var(--blue-light);
+}
+
+.icon-tile svg { width: 22px; height: 22px; stroke-width: 1.5; }
+
+/* ---------- Section divider line ---------- */
+.hr-glow {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, rgba(126, 211, 255, 0.35), transparent);
+}
+
+/* ---------- Scroll reveal base -----------
+   Only hidden-by-default once JS has confirmed it's running
+   (html.js-ready, set by an inline script in <body>).
+   If JS fails to load for any reason, content stays visible. */
+.js-ready .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
