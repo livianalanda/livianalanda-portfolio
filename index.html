@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="css/sections.css">
 <link rel="stylesheet" href="css/animations.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/chat.css">
 </head>
 <body>
 <script>document.documentElement.classList.add('js-ready');</script>
@@ -448,11 +449,58 @@ df.groupby(<span class="val">'month'</span>)</code>
   </div>
 </footer>
 
+<div class="lyra-widget" id="lyra-widget">
+
+  <!-- bolinha flutuante -->
+  <button class="lyra-bubble" id="lyra-bubble" aria-label="Conversar com a Lyra">
+    <span class="lyra-bubble__ring"></span>
+    <img src="assets/images/lyra-chat.png" alt="" />
+  </button>
+
+  <!-- painel do chat -->
+  <div class="lyra-panel glass" id="lyra-panel" role="dialog" aria-label="Chat com a Lyra" aria-hidden="true">
+    <div class="lyra-panel__header">
+      <div class="lyra-panel__id">
+        <span class="lyra-panel__avatar"><img src="assets/images/lyra-chat.png" alt="" /></span>
+        <div>
+          <strong>Lyra</strong>
+          <span class="lyra-panel__status"><i></i>AI Assistant</span>
+        </div>
+      </div>
+      <button class="lyra-panel__close" id="lyra-close" aria-label="Fechar chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="lyra-panel__messages" id="lyra-messages">
+      <div class="lyra-msg lyra-msg--bot">
+        Oi, eu sou a Lyra 👋 Posso te contar sobre os projetos, habilidades e experiência da Lívia. O que você quer saber?
+      </div>
+      <div class="lyra-suggestions" id="lyra-suggestions">
+        <button class="lyra-chip">Quais projetos ela já fez?</button>
+        <button class="lyra-chip">Quais são as habilidades dela?</button>
+        <button class="lyra-chip">Como entro em contato?</button>
+      </div>
+    </div>
+
+    <form class="lyra-panel__input" id="lyra-form">
+      <input type="text" id="lyra-input" placeholder="Pergunte algo à Lyra..." autocomplete="off" />
+      <button type="submit" aria-label="Enviar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+      </button>
+    </form>
+    <div class="lyra-panel__foot" id="lyra-mode-tag">modo demonstração</div>
+  </div>
+</div>
+
 <script src="js/navbar.js"></script>
 <script src="js/particles.js"></script>
 <script src="js/cursor.js"></script>
 <script src="js/scroll.js"></script>
 <script src="js/counters.js"></script>
 <script src="js/main.js"></script>
+<script src="js/lyra-knowledge.js"></script>
+<script src="js/lyra-chat.js"></script>
+
 </body>
 </html>

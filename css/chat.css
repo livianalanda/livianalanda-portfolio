@@ -1,0 +1,294 @@
+.lyra-widget {
+  position: fixed;
+  right: clamp(1rem, 4vw, 2.2rem);
+  bottom: clamp(1rem, 4vw, 2.2rem);
+  z-index: 500;
+}
+
+/* ---------- Floating bubble ---------- */
+.lyra-bubble {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  box-shadow: var(--shadow-glow-strong);
+  animation: floatY 6s ease-in-out infinite;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.lyra-bubble:hover {
+  transform: scale(1.06);
+}
+
+.lyra-bubble img {
+  width: 90%;
+  height: 85%;
+  object-fit: cover;
+  object-position: top center;
+  transform: scale(1.5) translateY(1%);
+}
+
+.lyra-bubble__ring {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px solid rgba(126, 211, 255, 0.4);
+  animation: ringPulse 2.6s ease-out infinite;
+  pointer-events: none;
+}
+
+.lyra-widget.is-open .lyra-bubble {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.6);
+}
+
+/* ---------- Chat panel ---------- */
+.lyra-panel {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: min(370px, calc(100vw - 2rem));
+  height: min(560px, 75vh);
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(16px) scale(0.98);
+  pointer-events: none;
+  transition: opacity var(--transition-med), transform var(--transition-med);
+  transform-origin: bottom right;
+}
+
+.lyra-widget.is-open .lyra-panel {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.lyra-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem 1.2rem;
+  border-bottom: 1px solid rgba(120, 180, 255, 0.16);
+  flex-shrink: 0;
+}
+
+.lyra-panel__id {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.lyra-panel__avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  flex-shrink: 0;
+}
+
+.lyra-panel__avatar img {
+  width: 90%;
+  height: 80%;
+  object-fit: cover;
+  object-position: top center;
+  transform: scale(1.5) translateY(1%);
+}
+
+.lyra-panel__id strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--white-blue);
+}
+
+.lyra-panel__status {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.lyra-panel__status i {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #7EE7A8;
+  box-shadow: 0 0 6px #7EE7A8;
+}
+
+.lyra-panel__close {
+  width: 32px; height: 32px;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-subtitle);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.lyra-panel__close:hover {
+  background: rgba(120, 180, 255, 0.1);
+  color: var(--white-blue);
+}
+
+.lyra-panel__close svg { width: 16px; height: 16px; }
+
+/* ---------- Messages ---------- */
+.lyra-panel__messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(126, 211, 255, 0.3) transparent;
+}
+
+.lyra-panel__messages::-webkit-scrollbar { width: 5px; }
+.lyra-panel__messages::-webkit-scrollbar-thumb {
+  background: rgba(126, 211, 255, 0.3);
+  border-radius: 999px;
+}
+
+.lyra-msg {
+  max-width: 86%;
+  padding: 0.7rem 0.95rem;
+  border-radius: 16px;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  animation: msgIn 320ms var(--ease-out);
+}
+
+@keyframes msgIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.lyra-msg--bot {
+  align-self: flex-start;
+  background: rgba(62, 166, 255, 0.08);
+  border: 1px solid rgba(120, 180, 255, 0.2);
+  border-bottom-left-radius: 4px;
+  color: var(--text-body);
+}
+
+.lyra-msg--user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, rgba(62, 166, 255, 0.3), rgba(28, 120, 255, 0.2));
+  border: 1px solid rgba(126, 211, 255, 0.35);
+  border-bottom-right-radius: 4px;
+  color: var(--white-blue);
+}
+
+.lyra-msg--typing {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 0.85rem 1rem;
+}
+
+.lyra-msg--typing span {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--blue-light);
+  animation: typingDot 1.2s ease-in-out infinite;
+}
+
+.lyra-msg--typing span:nth-child(2) { animation-delay: 0.15s; }
+.lyra-msg--typing span:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes typingDot {
+  0%, 60%, 100% { opacity: 0.3; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-3px); }
+}
+
+.lyra-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.2rem;
+}
+
+.lyra-chip {
+  font-size: 0.76rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(120, 180, 255, 0.25);
+  background: rgba(62, 166, 255, 0.06);
+  color: var(--blue-light);
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.lyra-chip:hover {
+  border-color: var(--glass-border-hover);
+  background: rgba(62, 166, 255, 0.14);
+}
+
+/* ---------- Input ---------- */
+.lyra-panel__input {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid rgba(120, 180, 255, 0.16);
+  flex-shrink: 0;
+}
+
+.lyra-panel__input input {
+  flex: 1;
+  background: rgba(8, 20, 45, 0.5);
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  font-size: 0.85rem;
+  color: var(--white-blue);
+  transition: border-color var(--transition-fast);
+}
+
+.lyra-panel__input input:focus {
+  outline: none;
+  border-color: var(--blue-electric);
+}
+
+.lyra-panel__input button {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, rgba(62, 166, 255, 0.35), rgba(28, 120, 255, 0.25));
+  border: 1px solid rgba(126, 211, 255, 0.5);
+  color: var(--white-blue);
+  transition: transform var(--transition-fast);
+}
+
+.lyra-panel__input button:hover { transform: scale(1.08); }
+
+.lyra-panel__foot {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 0.5rem 0 0.8rem;
+  flex-shrink: 0;
+}
+
+.lyra-panel__foot.is-live { color: #7EE7A8; }
+
+@media (max-width: 480px) {
+  .lyra-panel {
+    width: calc(100vw - 1.5rem);
+    height: 70vh;
+    right: -0.25rem;
+  }
+  .lyra-bubble { width: 56px; height: 56px; }
+}
