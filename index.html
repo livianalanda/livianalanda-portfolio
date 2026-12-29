@@ -396,23 +396,25 @@ df.groupby(<span class="val">'month'</span>)</code>
             </a>
           </div>
         </div>
-        <form class="contact__form" id="contact-form">
+        <form class="contact__form" id="contact-form" action="https://formspree.io/f/xjyrljkn" method="post">
+          <input type="hidden" name="_subject" value="Novo contato pelo portfólio de Lívia Nalanda" />
           <div class="form-field">
             <label for="name">Nome</label>
-            <input id="name" type="text" placeholder="Seu nome" required />
+            <input id="name" name="name" type="text" placeholder="Seu nome" autocomplete="name" maxlength="100" required />
           </div>
           <div class="form-field">
             <label for="email">E-mail</label>
-            <input id="email" type="email" placeholder="seu@email.com" required />
+            <input id="email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" maxlength="254" required />
           </div>
           <div class="form-field">
             <label for="message">Mensagem</label>
-            <textarea id="message" placeholder="Conte-me sobre o seu projeto..." required></textarea>
+            <textarea id="message" name="message" placeholder="Conte-me sobre o seu projeto..." maxlength="3000" required></textarea>
           </div>
-          <button type="submit" class="btn btn--primary">Abrir e-mail
+          <button type="submit" class="btn btn--primary" id="contact-submit"><span id="contact-button-label">Enviar mensagem</span>
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
           </button>
-          <p class="contact-hint">Abre seu aplicativo de e-mail com a mensagem preenchida. Você pode revisar antes de enviar.</p>
+          <p class="contact-hint" id="contact-status" role="status" aria-live="polite"></p>
+          <p class="contact-hint">Sua mensagem, nome e e-mail são encaminhados pelo Formspree para fins de contato. Você também pode escrever diretamente para <a href="mailto:livianalanda.contato@gmail.com">livianalanda.contato@gmail.com</a>.</p>
         </form>
       </div>
     </div>
