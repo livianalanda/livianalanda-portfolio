@@ -23,8 +23,13 @@ function createLyraResponder(kb) {
     if (/projet.*(futur|planejad|proxim|nao iniciad)|futur.*projet|\bfuturos\b|\broadmap\b/.test(q)) return 'Projetos futuros (não iniciados):\n• Dashboard de Performance — Power BI e SQL.\n• Pipeline de Dados — Python, SQL e ETL.\nAs fases previstas estão nos respectivos cartões.';
     if (/em andamento|em desenvolvimento|fazendo agora|projet.*atual/.test(q)) return 'Em andamento: Portfólio interativo com Lyra. A identidade visual e a publicação inicial já existem; a vitrine e as interações estão evoluindo.';
     if (/concluid|realizad|ja (fez|construiu|entregou)|finalizad/.test(q)) return 'Entregas concluídas no escopo de aprendizado:\n• Auryx — protótipo experimental colaborativo, incluindo o SGFC, não uma empresa.\n• Protótipo acadêmico de análise de clientes — proposta e documentação com dados fictícios.\nO portfólio continua em evolução.';
-    if (/certifica|diploma|credencia/.test(q)) return kb.certificacoes;
-    if (/formacao|faculdade|estud|aprender|curso|graduacao|ingles/.test(q)) return kb.estudos;
+    if (/curriculo|\bcv\b|baixar|\bpdf\b|documento/.test(q)) return kb.documentos;
+    if (/idioma|ingles|portugues|lingua estrangeira/.test(q)) return kb.idiomas;
+    if (/competencia|diferencia|comportamental|qualidade|soft skill/.test(q)) return kb.competencias;
+    if (/formacao e curso/.test(q)) return kb.formacao + '\n' + kb.certificacoes;
+    if (/certifica|diploma|credencia|curso/.test(q)) return kb.certificacoes;
+    if (/formacao|faculdade|graduacao/.test(q)) return kb.formacao;
+    if (/estud|aprender/.test(q)) return kb.estudos;
     if (/habilidad|skill|stack|ferramenta|tecnologia|\bsql\b|\bpython\b|excel|power bi|javascript|html|css/.test(q)) return kb.habilidades;
     if (/experienc|empreg|trabalh|atendimento|suporte|\bn1\b|prime internet/.test(q)) return kb.experiencia;
     if (/vaga|contrat|carreira|objetivo|oportunidad|area de dados/.test(q)) return kb.carreira;
@@ -80,7 +85,8 @@ function initLyraChat() {
     const approvedLinks = new Set([
       'https://auryxgroup.netlify.app/',
       'https://sistema-de-gestao-financeira-credores.netlify.app/',
-      'https://github.com/livianalanda/sistema-de-gestao-financeira-credores'
+      'https://github.com/livianalanda/sistema-de-gestao-financeira-credores',
+      'https://livianalanda.github.io/livianalanda-portfolio/#documentos'
     ]);
     const parts = text.split(/(https:\/\/[^\s)]+)/g);
     parts.forEach(part => {
