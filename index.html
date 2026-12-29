@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="css/animations.css">
 <link rel="stylesheet" href="css/responsive.css">
 <link rel="stylesheet" href="css/chat.css">
+<link rel="stylesheet" href="css/portfolio-update.css">
 </head>
 <body>
 <script>document.documentElement.classList.add('js-ready');</script>
@@ -59,17 +60,18 @@
     <div class="container hero__inner">
       <div class="hero__text">
         <div class="hero__eyebrow-row">
-          <span class="eyebrow">Lyra · AI Assistant</span>
+          <span class="eyebrow">Lyra · Assistente do portfólio</span>
         </div>
         <h1 class="hero__title">Lívia <span class="text-gradient">Nalanda</span></h1>
         <p class="hero__subtitle">Engenharia de Software • Data Analytics</p>
-        <p class="hero__desc">Transformando dados em insights estratégicos e decisões inteligentes — do planejamento tático à visualização de indicadores.</p>
+        <p class="hero__desc">Estudante de Engenharia de Software, construindo minha trajetória em Dados e Business Intelligence. Explore meus projetos, estudos e evolução.</p>
         <div class="hero__ctas">
           <a href="#projetos" class="btn btn--primary">Ver projetos
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </a>
           <a href="#contato" class="btn">Falar comigo</a>
         </div>
+        <p class="stack-label">Ferramentas em estudo</p>
         <div class="hero__stack">
           <span class="pill">SQL</span>
           <span class="pill">Python</span>
@@ -101,7 +103,7 @@
         <img class="hero__lyra" src="assets/images/lyra-hero.png" alt="Lyra, mascote e assistente de IA, flutuando sobre uma plataforma holográfica" />
 
         <div class="float-card float-card--sql glass">
-          <div class="float-card__head"><span>SQL Query</span><span class="dot"></span></div>
+          <div class="float-card__head"><span>SQL · exemplo</span><span class="dot"></span></div>
           <code><span class="kw">SELECT</span> month,
   <span class="kw">COUNT</span>(*) <span class="kw">AS</span> <span class="id">total_orders</span>
 <span class="kw">FROM</span> orders
@@ -109,20 +111,20 @@
         </div>
 
         <div class="float-card float-card--python glass">
-          <div class="float-card__head"><span>Python</span><span class="dot"></span></div>
+          <div class="float-card__head"><span>Python · exemplo</span><span class="dot"></span></div>
           <code><span class="kw">import</span> pandas <span class="kw">as</span> pd
 df = pd.read_csv(<span class="val">'data.csv'</span>)
 df.groupby(<span class="val">'month'</span>)</code>
         </div>
 
         <div class="float-card float-card--kpi glass">
-          <div class="float-card__head"><span>KPIs</span><span class="dot"></span></div>
+          <div class="float-card__head"><span>KPI ilustrativo</span><span class="dot"></span></div>
           <div class="kpi-num">8.742.512</div>
           <div class="kpi-delta">+21,3% vs. mês anterior</div>
         </div>
 
         <div class="float-card float-card--chart glass">
-          <div class="float-card__head"><span>Revenue Trend</span><span class="dot"></span></div>
+          <div class="float-card__head"><span>Gráfico ilustrativo</span><span class="dot"></span></div>
           <svg viewBox="0 0 140 46" width="140" height="46">
             <polyline points="0,36 20,30 40,32 60,20 80,24 100,10 120,14 140,4" fill="none" stroke="#3EA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -137,7 +139,7 @@ df.groupby(<span class="val">'month'</span>)</code>
   <section class="section" id="sobre">
     <div class="container about__grid">
       <div class="about__portrait glass reveal">
-        <img src="assets/images/protagonista.jpeg" alt="Lívia Nalanda, diretora de planejamento tático e cofundadora da Auryx" />
+        <img src="assets/images/protagonista.jpeg" alt="Lívia Nalanda" />
       </div>
       <div class="about__text reveal">
         <span class="eyebrow">Sobre mim</span>
@@ -146,9 +148,9 @@ df.groupby(<span class="val">'month'</span>)</code>
         <p>Minha experiência me ensinou a investigar problemas, organizar demandas, comunicar soluções com clareza e lidar diariamente com diferentes situações técnicas. Paralelamente à graduação, direciono meus estudos para <b>análise de dados, desenvolvimento, inteligência artificial e automação.</b></p>
         <p>Venho desenvolvendo conhecimentos em SQL, Python, Power BI, Excel, MySQL, JavaScript, Git/GitHub e desenvolvimento web. Meu objetivo é conectar essas áreas para transformar informações em soluções úteis e resolver problemas reais.</p>
         <div class="about__stats">
-          <div class="about__stat"><b data-counter="2" data-suffix=" anos +">0</b><span>Experiência em tecnologia</span></div>
-          <div class="about__stat"><b data-counter="5" data-suffix="+">0</b><span>projetos entregues</span></div>
-          <div class="about__stat"><b data-counter="4">0</b><span>ferramentas principais</span></div>
+          <div class="about__stat"><b>Dados &amp; BI</b><span>Foco profissional</span></div>
+          <div class="about__stat"><b>Eng. Software</b><span>Graduação em andamento</span></div>
+          <div class="about__stat"><b>Projetos</b><span>Aprendizado na prática</span></div>
         </div>
       </div>
     </div>
@@ -167,54 +169,42 @@ df.groupby(<span class="val">'month'</span>)</code>
           <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
           </div>
-          <h3>SQL</h3>
-          <p>Modelagem de dados, consultas complexas e otimização de performance.</p>
-          <div class="skill-card__bar"><i style="width:92%"></i></div>
+          <h3>SQL</h3><p>Fundamentos de bancos de dados, consultas e modelagem; aprofundando a prática.</p><span class="skill-level">Em desenvolvimento</span>
         </div>
 
         <div class="skill-card glass reveal">
           <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 3v4H9V5l3-3z"/><path d="M12 22l-3-3v-4h6v4l-3 3z"/><circle cx="9.5" cy="7.5" r="1"/><circle cx="14.5" cy="16.5" r="1"/></svg>
           </div>
-          <h3>Python</h3>
-          <p>Automação, análise exploratória e scripts de tratamento de dados.</p>
-          <div class="skill-card__bar"><i style="width:85%"></i></div>
+          <h3>Python</h3><p>Aprendizado planejado para análise de dados e automação.</p><span class="skill-level">Trilha futura</span>
         </div>
 
         <div class="skill-card glass reveal">
           <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="7" width="4" height="14" rx="1"/><rect x="17" y="3" width="4" height="18" rx="1"/></svg>
           </div>
-          <h3>Power BI</h3>
-          <p>Dashboards executivos, DAX e storytelling com dados.</p>
-          <div class="skill-card__bar"><i style="width:88%"></i></div>
+          <h3>Power BI</h3><p>Primeiros passos em visualização de dados, Power Query e DAX.</p><span class="skill-level">Iniciante</span>
         </div>
 
         <div class="skill-card glass reveal">
           <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>
           </div>
-          <h3>Excel</h3>
-          <p>Modelos financeiros, tabelas dinâmicas e automações avançadas.</p>
-          <div class="skill-card__bar"><i style="width:95%"></i></div>
+          <h3>Excel</h3><p>Fundamentos de planilhas, fórmulas e organização de informações.</p><span class="skill-level">Iniciante</span>
         </div>
 
         <div class="skill-card glass reveal">
           <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 3l0 6l6 0"/></svg>
           </div>
-          <h3>Planejamento Tático</h3>
-          <p>Estruturação de metas, indicadores e processos de decisão.</p>
-          <div class="skill-card__bar"><i style="width:90%"></i></div>
+          <h3>Organização de demandas</h3><p>Atendimento, investigação de problemas e acompanhamento de chamados em ambiente de tecnologia.</p><span class="skill-level">Experiência prática</span>
         </div>
 
         <div class="skill-card glass reveal">
           <div class="icon-tile">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M6 19V9M12 19V5M18 19v12"/></svg>
           </div>
-          <h3>Data Storytelling</h3>
-          <p>Comunicação de resultados com clareza para stakeholders.</p>
-          <div class="skill-card__bar"><i style="width:87%"></i></div>
+          <h3>Desenvolvimento Web</h3><p>Estudos de HTML, CSS, JavaScript e Git/GitHub na graduação.</p><span class="skill-level">Em desenvolvimento</span>
         </div>
 
       </div>
@@ -225,60 +215,72 @@ df.groupby(<span class="val">'month'</span>)</code>
   <section class="section" id="projetos">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Trabalhos</span>
-        <h2>Projetos selecionados</h2>
+        <span class="eyebrow">Portfólio em evolução</span>
+        <h2>Projetos &amp; jornada de desenvolvimento</h2>
+        <p>Do primeiro protótipo aos próximos desafios: acompanhe o que já construí, o que estou desenvolvendo e o que pretendo aprender.</p>
       </div>
-      <div class="projects__grid">
-
-        <article class="project-card glass reveal">
-          <div class="project-card__thumb">
-            <svg viewBox="0 0 200 100" width="70%"><polyline points="0,80 30,60 60,68 90,35 120,45 150,15 180,25" fill="none" stroke="#3EA6FF" stroke-width="2"/></svg>
-          </div>
-          <h3>Auryx</h3>
-          <p>Cofundação e Direção de Planejamento Tático em uma empresa focada em transformar estratégia em execução orientada por dados.</p>
-          <div class="project-card__tags">
-            <span class="tag">Estratégia</span>
-            <span class="tag">Planejamento</span>
-            <span class="tag">Dashboards</span>
-          </div>
-          <a href="#contato" class="project-card__link">Saiba mais
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-        </article>
-
-        <article class="project-card glass reveal">
-          <div class="project-card__thumb">
-            <svg viewBox="0 0 100 100" width="45%"><circle cx="50" cy="50" r="40" fill="none" stroke="#3EA6FF" stroke-width="8" stroke-dasharray="180 250"/></svg>
-          </div>
-          <h3>Dashboard de Performance</h3>
-          <p>Painel executivo para acompanhamento de indicadores comerciais em tempo real, construído em Power BI.</p>
-          <div class="project-card__tags">
-            <span class="tag">Power BI</span>
-            <span class="tag">DAX</span>
-            <span class="tag">KPIs</span>
-          </div>
-          <a href="#contato" class="project-card__link">Saiba mais
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-        </article>
-
-        <article class="project-card glass reveal">
-          <div class="project-card__thumb">
-            <svg viewBox="0 0 24 24" width="30%" fill="none" stroke="#3EA6FF" stroke-width="1.4"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/></svg>
-          </div>
-          <h3>Pipeline de Dados</h3>
-          <p>Automação de ETL em Python e SQL para consolidação de bases comerciais e financeiras.</p>
-          <div class="project-card__tags">
-            <span class="tag">Python</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Automação</span>
-          </div>
-          <a href="#contato" class="project-card__link">Saiba mais
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-        </article>
-
+      <div class="project-tabs" aria-label="Filtrar projetos">
+        <button type="button" class="project-tab" data-filter="all" aria-pressed="true">Todos <span>5</span></button>
+        <button type="button" class="project-tab" data-filter="completed" aria-pressed="false">Concluídos <span>2</span></button>
+        <button type="button" class="project-tab" data-filter="in-progress" aria-pressed="false">Em andamento <span>1</span></button>
+        <button type="button" class="project-tab" data-filter="planned" aria-pressed="false">Futuros <span>2</span></button>
       </div>
+      <p class="project-count" id="project-count" aria-live="polite">5 projetos · incluindo protótipos e planos</p>
+      <div class="projects__grid" id="projects-grid">
+        <article id="project-auryx" class="project-card glass" data-project-status="completed">
+      <figure class="project-preview"><button type="button" class="project-card__thumb project-preview-button" data-preview="assets/images/projects/auryx.jpg" data-preview-caption="Captura real do site da Auryx" aria-label="Ampliar prévia: Página inicial da Auryx"><img src="assets/images/projects/auryx.jpg" alt="Página inicial da Auryx" loading="lazy" /></button><figcaption>Captura real do site da Auryx · Clique para ampliar</figcaption></figure>
+      <span class="project-status project-status--completed">Protótipo experimental</span>
+      <h3>Auryx</h3><p>Iniciativa colaborativa criada com dois amigos para explorar uma ideia de empresa. O grupo desenvolveu identidade, site e um protótipo de sistema financeiro. Não é uma empresa em funcionamento.</p>
+      <div class="project-card__tags"><span class="tag">Estratégia</span><span class="tag">Colaboração</span><span class="tag">Prototipagem</span></div>
+      <div class="project-links">
+      <a class="project-visit" href="https://auryxgroup.netlify.app/" target="_blank" rel="noopener noreferrer">Visitar site da Auryx</a>
+      <a class="project-source" href="https://github.com/livianalanda/site-auryx" target="_blank" rel="noopener noreferrer">Código no GitHub</a>
+      </div>
+      <details class="project-details group-projects" id="auryx-projects"><summary>Projetos da Auryx <span class="project-group-count">1</span></summary>
+        <article class="group-project-card">
+          <figure class="project-preview"><button type="button" class="project-card__thumb project-preview-button" data-preview="assets/images/projects/sgfc.png" data-preview-caption="Captura do repositório · dados ilustrativos" aria-label="Ampliar prévia: Painel demonstrativo do SGFC com dados de exemplo"><img src="assets/images/projects/sgfc.png" alt="Painel demonstrativo do SGFC com dados de exemplo" loading="lazy" /></button><figcaption>Captura do repositório · dados ilustrativos · Clique para ampliar</figcaption></figure>
+          <span class="project-status project-status--completed">Protótipo demonstrativo</span>
+          <h4>Sistema de Gestão Financeira para Credores (SGFC)</h4>
+          <p>Projeto experimental desenvolvido pelo grupo da Auryx. Apresenta uma interface de gestão de empréstimos, clientes e recebimentos, com painel financeiro, fluxo de caixa, calendário e relatórios. Não é um produto comercial.</p>
+          <div class="project-card__tags"><span class="tag">Gestão financeira</span><span class="tag">Dashboard</span><span class="tag">Front-end</span></div>
+          <div class="project-links"><a class="project-visit" href="https://sistema-de-gestao-financeira-credores.netlify.app/" target="_blank" rel="noopener noreferrer">Visitar sistema</a><a class="project-source" href="https://github.com/livianalanda/sistema-de-gestao-financeira-credores" target="_blank" rel="noopener noreferrer">Código no GitHub</a></div>
+          <p class="preview-caption">O site abre na tela de login; a imagem acima é a prévia do dashboard publicada no repositório. Não é necessário acessar dados reais para conhecer a interface.</p>
+          <details class="project-details"><summary>Ver fases do SGFC</summary><ol class="project-phases">
+            <li class="phase phase--done"><span>Conceito e interface demonstrativa</span><small>Concluída</small></li>
+            <li class="phase phase--done"><span>Protótipo, documentação e publicação</span><small>Concluída</small></li>
+            <li class="phase phase--not-scope"><span>Validação e operação comercial</span><small>Fora do escopo</small></li>
+          </ol></details>
+          <button type="button" class="project-ask" data-lyra-question="O que é o SGFC, sistema de credores?">Perguntar à Lyra sobre SGFC</button>
+        </article>
+      </details>
+      <details class="project-details"><summary>Ver fases do projeto</summary><ol class="project-phases"><li class="phase phase--done"><span>Ideia e proposta inicial</span><small>Concluída</small></li><li class="phase phase--done"><span>Identidade e presença digital (site e Instagram)</span><small>Concluída</small></li><li class="phase phase--done"><span>Projeto demonstrativo (site e PDF)</span><small>Concluída</small></li><li class="phase phase--not-scope"><span>Validação comercial e operação</span><small>Fora do escopo</small></li></ol><div class="project-next"><strong>Entrega experimental</strong><span>Site, Instagram e materiais demonstrativos existentes.</span></div><button type="button" class="project-ask" data-lyra-question="Fale sobre Auryx">Perguntar à Lyra</button></details>
+    </article><article id="project-prime" class="project-card glass" data-project-status="completed">
+      <div class="project-card__thumb" aria-hidden="true"><svg viewBox="0 0 200 100" width="62%" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="23" y="25" width="44" height="46" rx="5"/><rect x="79" y="12" width="44" height="59" rx="5"/><rect x="135" y="38" width="44" height="33" rx="5"/></svg></div>
+      <span class="project-status project-status--completed">Projeto acadêmico</span>
+      <h3>Protótipo acadêmico de análise de clientes</h3><p>Projeto de extensão de Engenharia de Software sobre classificação de clientes, inadimplência e oportunidades de retorno. Protótipo com dados fictícios, sem implantação comercial.</p>
+      <div class="project-card__tags"><span class="tag">Análise de negócio</span><span class="tag">Prototipagem</span><span class="tag">Dados</span></div>
+      <details class="project-details"><summary>Ver fases do projeto</summary><ol class="project-phases"><li class="phase phase--done"><span>Definição do problema</span><small>Concluída</small></li><li class="phase phase--done"><span>Proposta de solução e classificação</span><small>Concluída</small></li><li class="phase phase--done"><span>Protótipo e documentação acadêmica</span><small>Concluída</small></li><li class="phase phase--not-scope"><span>Implantação em produção</span><small>Fora do escopo</small></li></ol><div class="project-next"><strong>Entrega acadêmica</strong><span>Protótipo e relatório; sem dados reais de clientes.</span></div><button type="button" class="project-ask" data-lyra-question="Fale sobre Protótipo acadêmico de análise de clientes">Perguntar à Lyra</button></details>
+    </article><article id="project-portfolio" class="project-card glass" data-project-status="in-progress">
+      <figure class="project-preview"><button type="button" class="project-card__thumb project-preview-button" data-preview="assets/images/projects/lyra.jpg" data-preview-caption="Visual original do portfólio · KPIs ilustrativos" aria-label="Ampliar prévia: Página inicial do portfólio com Lyra"><img src="assets/images/projects/lyra.jpg" alt="Página inicial do portfólio com Lyra" loading="lazy" /></button><figcaption>Visual original do portfólio · KPIs ilustrativos · Clique para ampliar</figcaption></figure>
+      <span class="project-status project-status--in-progress">Evolução contínua</span>
+      <h3>Portfólio interativo com Lyra</h3><p>Meu espaço para documentar projetos, conhecimentos e trajetória na tecnologia. O site já está online e recebe melhorias ao longo dos estudos.</p>
+      <div class="project-card__tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <details class="project-details"><summary>Ver fases do projeto</summary><ol class="project-phases"><li class="phase phase--done"><span>Site e identidade visual</span><small>Concluída</small></li><li class="phase phase--done"><span>Publicação inicial</span><small>Concluída</small></li><li class="phase phase--active"><span>Organização do portfólio e evolução da Lyra</span><small>Em andamento</small></li><li class="phase phase--todo"><span>Novos estudos de caso</span><small>A iniciar</small></li></ol><div class="project-next"><strong>Próxima etapa</strong><span>Atualizar a vitrine com projetos à medida que forem realizados.</span></div><a class="project-source" href="https://github.com/livianalanda/livianalanda-portfolio" target="_blank" rel="noopener">Ver código no GitHub</a><button type="button" class="project-ask" data-lyra-question="Fale sobre Portfólio interativo com Lyra">Perguntar à Lyra</button></details>
+    </article><article id="project-dashboard" class="project-card glass" data-project-status="planned">
+      <div class="project-card__thumb" aria-hidden="true"><svg viewBox="0 0 200 100" width="62%" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="50" r="34"/><path d="M100 16v34h34"/></svg></div>
+      <span class="project-status project-status--planned">Não iniciado</span>
+      <h3>Dashboard de Performance</h3><p>Projeto futuro para criar um painel de indicadores comerciais a partir de uma base de dados de estudo, com foco em análise e visualização.</p>
+      <div class="project-card__tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">KPIs</span></div>
+      <details class="project-details"><summary>Ver fases do projeto</summary><ol class="project-phases"><li class="phase phase--todo"><span>Definir problema e indicadores</span><small>A iniciar</small></li><li class="phase phase--todo"><span>Selecionar e preparar dados</span><small>A iniciar</small></li><li class="phase phase--todo"><span>Modelar e criar visualizações</span><small>A iniciar</small></li><li class="phase phase--todo"><span>Documentar insights e publicar</span><small>A iniciar</small></li></ol><div class="project-next"><strong>Próxima etapa</strong><span>Estudar os fundamentos de Excel, SQL e Power BI.</span></div><button type="button" class="project-ask" data-lyra-question="Fale sobre Dashboard de Performance">Perguntar à Lyra</button></details>
+    </article><article id="project-pipeline" class="project-card glass" data-project-status="planned">
+      <div class="project-card__thumb" aria-hidden="true"><svg viewBox="0 0 200 100" width="62%" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="42" cy="25" rx="22" ry="10"/><path d="M20 25v42c0 13 44 13 44 0V25M64 47h31m35 0h30"/><rect x="95" y="30" width="35" height="35" rx="5"/><ellipse cx="170" cy="47" rx="18" ry="25"/></svg></div>
+      <span class="project-status project-status--planned">Não iniciado</span>
+      <h3>Pipeline de Dados</h3><p>Projeto futuro para praticar extração, transformação e carregamento de dados com Python e SQL. Não há implementação ou resultados ainda.</p>
+      <div class="project-card__tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">ETL</span></div>
+      <details class="project-details"><summary>Ver fases do projeto</summary><ol class="project-phases"><li class="phase phase--todo"><span>Definir fonte e objetivo</span><small>A iniciar</small></li><li class="phase phase--todo"><span>Construir extração e transformação</span><small>A iniciar</small></li><li class="phase phase--todo"><span>Validar e carregar dados</span><small>A iniciar</small></li><li class="phase phase--todo"><span>Documentar testes e resultados</span><small>A iniciar</small></li></ol><div class="project-next"><strong>Próxima etapa</strong><span>Consolidar fundamentos de SQL e iniciar Python.</span></div><button type="button" class="project-ask" data-lyra-question="Fale sobre Pipeline de Dados">Perguntar à Lyra</button></details>
+    </article>
+      </div>
+      <div class="project-note">Projetos futuros são planos de aprendizado, não entregas. As fases mostram o progresso real de cada iniciativa.</div>
     </div>
   </section>
 
@@ -295,7 +297,7 @@ df.groupby(<span class="val">'month'</span>)</code>
           <div class="timeline-item__meta">Atual</div>
           <h3>Atendimento e Suporte Técnico (N1)</h3>
           <h4>PRIME INTERNET</h4>
-          <p>Atuação em atendimento e suporte técnico inicial em ambiente de provedor de internet, realizando análise básica de conectividade e instabilidades, verificação de conexões e equipamentos, utilização do sistema SGP, organização de demandas e direcionamento de chamados para equipes técnicas.
+          <p>Atuação em atendimento e suporte técnico inicial em ambiente de provedor de internet, realizando análise básica de conectividade e instabilidades, verificação de conexões e equipamentos, utilização do sistema SGP, organização de demandas e direcionamento de chamados para equipes técnicas.</p>
 
 <p>➥ Atendimento presencial, telefônico e via WhatsApp</p>
 <p>➥ Suporte técnico inicial para problemas de conexão</p>
@@ -305,33 +307,13 @@ df.groupby(<span class="val">'month'</span>)</code>
 <p>➥ Organização e acompanhamento de demandas</p>
         </div>
 
-        <!-- <div class="timeline-item reveal">
-          <div class="timeline-item__meta">2022 — 2024</div>
-          <h3>Analista de Business Intelligence Sênior</h3>
-          <h4>Nortec Soluções em Dados</h4>
-          <p>Liderei a estruturação da área de BI, criando dashboards executivos em Power BI e pipelines de ETL em Python. Reduzi em 40% o tempo de geração de relatórios gerenciais e implementei a cultura de decisão orientada por dados entre as áreas comercial e financeira.</p>
-        </div> -->
 
-        <!-- <div class="timeline-item reveal">
-          <div class="timeline-item__meta">2019 — 2022</div>
-          <h3>Analista de Dados Pleno</h3>
-          <h4>Vórtice Consultoria</h4>
-          <p>Responsável por modelagem de dados, automação de relatórios em SQL e Excel avançado, e suporte analítico direto à diretoria em processos de planejamento orçamentário e forecast.</p>
-        </div> -->
 
-        <!-- <div class="timeline-item reveal">
-          <div class="timeline-item__meta">Formação</div>
-          <h3>MBA em Data Science &amp; Analytics</h3>
-          <h4>FGV — Fundação Getulio Vargas</h4>
-          <p>Especialização em estatística aplicada, modelagem preditiva e ferramentas de business intelligence para tomada de decisão estratégica.</p>
-        </div> -->
 
-        <!-- <div class="timeline-item reveal">
-          <div class="timeline-item__meta">Formação</div>
-          <h3>Bacharelado em Administração</h3>
-          <h4>Universidade Federal de Goiás (UFG)</h4>
-          <p>Base em gestão, finanças e planejamento estratégico, com ênfase em projetos de conclusão voltados a análise de dados aplicada a negócios.</p>
-        </div> -->
+
+
+
+
 
       </div>
     </div>
@@ -342,7 +324,8 @@ df.groupby(<span class="val">'month'</span>)</code>
     <div class="container">
       <div class="section-head reveal">
         <span class="eyebrow">Credenciais</span>
-        <h2>Certificações</h2>
+        <h2>Formação &amp; cursos</h2>
+        <p>Graduação em Engenharia de Software e trilhas de aprendizagem. Certificados individuais serão vinculados após conferência.</p>
       </div>
       <div class="certs__grid">
 
@@ -352,7 +335,7 @@ df.groupby(<span class="val">'month'</span>)</code>
           </div>
           <div class="cert-card__text">
             <h3>Foundations: Data, Data, Everywhere</h3>
-            <span>Google (Cousera) · 2026</span>
+            <span>Google (Coursera) · 2026</span>
           </div>
         </div>
 
@@ -361,8 +344,8 @@ df.groupby(<span class="val">'month'</span>)</code>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg>
           </div>
           <div class="cert-card__text">
-            <h3>Power BI Completo — Do Básico ao Avançado</h3>
-            <span>Udemy · 2026</span>
+            <h3>Power BI — trilha de estudos</h3>
+            <span>Udemy · curso previsto para aprofundamento</span>
           </div>
         </div>
 
@@ -413,7 +396,7 @@ df.groupby(<span class="val">'month'</span>)</code>
             </a>
           </div>
         </div>
-        <form class="contact__form" onsubmit="event.preventDefault();">
+        <form class="contact__form" id="contact-form">
           <div class="form-field">
             <label for="name">Nome</label>
             <input id="name" type="text" placeholder="Seu nome" required />
@@ -426,15 +409,21 @@ df.groupby(<span class="val">'month'</span>)</code>
             <label for="message">Mensagem</label>
             <textarea id="message" placeholder="Conte-me sobre o seu projeto..." required></textarea>
           </div>
-          <button type="submit" class="btn btn--primary">Enviar mensagem
+          <button type="submit" class="btn btn--primary">Abrir e-mail
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
           </button>
+          <p class="contact-hint">Abre seu aplicativo de e-mail com a mensagem preenchida. Você pode revisar antes de enviar.</p>
         </form>
       </div>
     </div>
   </section>
 
 </main>
+
+<dialog id="project-preview-dialog" class="project-preview-dialog" aria-labelledby="preview-title">
+  <div class="preview-dialog-header"><h2 id="preview-title">Prévia do projeto</h2><button type="button" id="preview-close" aria-label="Fechar prévia">Fechar ✕</button></div>
+  <img id="preview-image" alt="" />
+</dialog>
 
 <!-- ================= FOOTER ================= -->
 <footer class="footer">
@@ -460,7 +449,7 @@ df.groupby(<span class="val">'month'</span>)</code>
 <div class="lyra-widget" id="lyra-widget">
 
   <!-- bolinha flutuante -->
-  <button class="lyra-bubble" id="lyra-bubble" aria-label="Conversar com a Lyra">
+  <button class="lyra-bubble" id="lyra-bubble" aria-label="Conversar com a Lyra" aria-expanded="false">
     <span class="lyra-bubble__ring"></span>
     <img src="assets/images/lyra-chat.png" alt="" />
   </button>
@@ -472,7 +461,7 @@ df.groupby(<span class="val">'month'</span>)</code>
         <span class="lyra-panel__avatar"><img src="assets/images/lyra-chat.png" alt="" /></span>
         <div>
           <strong>Lyra</strong>
-          <span class="lyra-panel__status"><i></i>AI Assistant</span>
+          <span class="lyra-panel__status"><i></i>Assistente do portfólio</span>
         </div>
       </div>
       <button class="lyra-panel__close" id="lyra-close" aria-label="Fechar chat">
@@ -480,24 +469,29 @@ df.groupby(<span class="val">'month'</span>)</code>
       </button>
     </div>
 
-    <div class="lyra-panel__messages" id="lyra-messages">
+    <div class="lyra-panel__messages" id="lyra-messages" aria-live="polite" role="log">
       <div class="lyra-msg lyra-msg--bot">
-        Oi, eu sou a Lyra 👋 Posso te contar sobre os projetos, habilidades e experiência da Lívia. O que você quer saber?
+        Oi, eu sou a Lyra! ✨ Quer conhecer a trajetória da Lívia, explorar projetos ou entender seus planos de Dados e BI?
       </div>
-      <div class="lyra-suggestions" id="lyra-suggestions">
-        <button class="lyra-chip">Quais projetos ela já fez?</button>
-        <button class="lyra-chip">Quais são as habilidades dela?</button>
-        <button class="lyra-chip">Como entro em contato?</button>
-      </div>
+    </div>
+    <div class="lyra-suggestions" id="lyra-suggestions" aria-label="Perguntas sugeridas">
+      <button class="lyra-chip" type="button">Projetos concluídos</button>
+      <button class="lyra-chip" type="button">Em andamento</button>
+      <button class="lyra-chip" type="button">Projetos futuros</button>
+      <button class="lyra-chip" type="button">O que é a Auryx?</button>
+      <button class="lyra-chip" type="button">Sistema de credores</button>
+      <button class="lyra-chip" type="button">O que está estudando?</button>
+      <button class="lyra-chip" type="button">Experiência profissional</button>
+      <button class="lyra-chip" type="button">Como entrar em contato?</button>
     </div>
 
     <form class="lyra-panel__input" id="lyra-form">
-      <input type="text" id="lyra-input" placeholder="Pergunte algo à Lyra..." autocomplete="off" />
+      <input type="text" id="lyra-input" aria-label="Pergunta para Lyra" maxlength="500" placeholder="Pergunte algo à Lyra..." autocomplete="off" />
       <button type="submit" aria-label="Enviar">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
       </button>
     </form>
-    <div class="lyra-panel__foot" id="lyra-mode-tag">modo demonstração</div>
+    <div class="lyra-panel__foot" id="lyra-mode-tag">respostas locais · conteúdo do portfólio</div>
   </div>
 </div>
 
@@ -509,6 +503,7 @@ df.groupby(<span class="val">'month'</span>)</code>
 <script src="js/main.js"></script>
 <script src="js/lyra-knowledge.js"></script>
 <script src="js/lyra-chat.js"></script>
+<script src="js/portfolio.js"></script>
 
 </body>
 </html>
