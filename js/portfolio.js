@@ -28,13 +28,55 @@ document.addEventListener('DOMContentLoaded', () => {
   }));
   document.getElementById('preview-close')?.addEventListener('click', () => dialog.close());
   dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  document.getElementById('contact-form')?.addEventListener('submit', event => {
+  const contactForm = document.getElementById('contact-form');
+  const contactButton = document.getElementById('contact-submit');
+  const contactLabel = document.getElementById('contact-button-label');
+  const contactStatus = document.getElementById('contact-status');
+  let sending = false;
+  contactForm?.addEventListener('submit', async event => {
     event.preventDefault();
+    if (sending) return;
     const name = document.getElementById('name').value.trim();
     const email = document.getElementById('email').value.trim();
     const message = document.getElementById('message').value.trim();
-    const subject = encodeURIComponent('Contato pelo portfólio — ' + name);
-    const body = encodeURIComponent('Nome: ' + name + '\nE-mail: ' + email + '\n\n' + message);
-    location.href = 'mailto:livianalanda.contato@gmail.com?subject=' + subject + '&body=' + body;
+    const data = { name, email, message, _subject: 'Novo contato pelo portfólio de Lívia Nalanda' };
+    function showStatus(text, state) {
+      contactStatus.textContent = text;
+      contactStatus.dataset.state = state;
+    }
+    if (!name || !email || !message) {
+      showStatus('Preencha seu nome, e-mail e mensagem.', 'error');
+      return;
+    }
+    sending = true;
+    contactButton.disabled = true;
+    contactLabel.textContent = 'Enviando...';
+    contactForm.setAttribute('aria-busy','true');
+    showStatus('Enviando sua mensagem...', 'pending');
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(contactForm.action, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+        signal: controller.signal,
+      });
+      const result = await response.json().catch(() => null);
+      if (response.ok && result && result.ok !== false && !result.errors) {
+        contactForm.reset();
+        showStatus('Mensagem enviada! Obrigada pelo contato. Retornarei pelo e-mail que você informou.', 'success');
+      } else {
+        showStatus('Não foi possível enviar. Seus dados foram mantidos; tente novamente ou use o e-mail direto.', 'error');
+      }
+    } catch {
+      showStatus('Não consegui confirmar o envio. Seus dados foram mantidos. Se necessário, entre em contato pelo e-mail direto.', 'error');
+    } finally {
+      clearTimeout(timer);
+      contactButton.disabled = false;
+      contactLabel.textContent = 'Enviar mensagem';
+      contactForm.setAttribute('aria-busy','false');
+      sending = false;
+    }
   });
 });

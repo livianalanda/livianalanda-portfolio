@@ -61,3 +61,11 @@
 #preview-image{width:100%;max-height:76vh;object-fit:contain;border-radius:10px}
 .lyra-msg a{color:var(--blue-light);text-decoration:underline;overflow-wrap:anywhere}
 @media(max-width:560px){.group-project-card{padding:.8rem}.project-preview-dialog{padding:.7rem}.preview-dialog-header h2{font-size:.85rem}}
+
+/* Contact feedback; never report success before the form service accepts the message. */
+#contact-status:empty{display:none}
+#contact-status:not(:empty){padding:.8rem 1rem;margin-top:0;border-radius:12px;border:1px solid rgba(126,211,255,.25);background:rgba(62,166,255,.07);font-size:.88rem;line-height:1.5}
+#contact-status[data-state="success"]{border-color:rgba(163,229,195,.48);background:rgba(75,180,120,.10);color:#a3e5c3}
+#contact-status[data-state="error"]{border-color:rgba(255,159,159,.5);background:rgba(180,65,65,.12);color:#ffc1c1}
+#contact-submit:disabled{opacity:.6;cursor:wait}
+.contact-hint a{color:var(--blue-light);text-decoration:underline;overflow-wrap:anywhere}
